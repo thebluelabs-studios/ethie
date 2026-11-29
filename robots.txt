@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hetaksh-cyber.github.io/ethie/sitemap.xml
