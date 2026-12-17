@@ -138,5 +138,5 @@
 
   /* ---------- arrive, then talk ---------- */
   const heroWrap = $('#heroEthieWrap');
-  playEntrance(heroWrap, 'drop').then(() => { hero.dataset.face = 'happy'; return wait(700); }).then(speakLoop);
+  if (heroWrap && hero) playEntrance(heroWrap, 'drop').then(() => { hero.dataset.face = 'happy'; return wait(700); }).then(speakLoop);
 })();
