@@ -1,0 +1,336 @@
+{
+ "items": [
+  {
+   "id": "style-midnight",
+   "name": "Midnight",
+   "kind": "style",
+   "note": "Deep night blues with a cool cyan glow.",
+   "forms": [
+    "classic",
+    "anime"
+   ],
+   "file": "items/style-midnight.ethie",
+   "img": "items/img/style-midnight.png"
+  },
+  {
+   "id": "style-sakura",
+   "name": "Sakura",
+   "kind": "style",
+   "note": "Cherry-blossom pinks, soft as spring.",
+   "forms": [
+    "classic",
+    "anime"
+   ],
+   "file": "items/style-sakura.ethie",
+   "img": "items/img/style-sakura.png"
+  },
+  {
+   "id": "style-mint",
+   "name": "Mint",
+   "kind": "style",
+   "note": "Fresh mint and sea-glass greens.",
+   "forms": [
+    "classic",
+    "anime"
+   ],
+   "file": "items/style-mint.ethie",
+   "img": "items/img/style-mint.png"
+  },
+  {
+   "id": "style-sunbeam",
+   "name": "Sunbeam",
+   "kind": "style",
+   "note": "Warm gold, like late afternoon light.",
+   "forms": [
+    "classic",
+    "anime"
+   ],
+   "file": "items/style-sunbeam.ethie",
+   "img": "items/img/style-sunbeam.png"
+  },
+  {
+   "id": "wear-headphones",
+   "name": "Headphones",
+   "kind": "clothes",
+   "note": "Big comfy headphones over her hood. Vibes only.",
+   "forms": [
+    "anime"
+   ],
+   "slot": "head",
+   "file": "items/wear-headphones.ethie",
+   "img": "items/img/wear-headphones.png"
+  },
+  {
+   "id": "wear-witch-hat",
+   "name": "Witch Hat",
+   "kind": "clothes",
+   "note": "A pointy hat with a gold buckle. Her antennae peek out.",
+   "forms": [
+    "anime"
+   ],
+   "slot": "head",
+   "file": "items/wear-witch-hat.ethie",
+   "img": "items/img/wear-witch-hat.png"
+  },
+  {
+   "id": "wear-cozy-scarf",
+   "name": "Cozy Scarf",
+   "kind": "clothes",
+   "note": "A striped knit scarf for cold-weather coding.",
+   "forms": [
+    "anime"
+   ],
+   "slot": "neck",
+   "file": "items/wear-cozy-scarf.ethie",
+   "img": "items/img/wear-cozy-scarf.png"
+  },
+  {
+   "id": "wear-starry-skirt",
+   "name": "Starry Skirt",
+   "kind": "clothes",
+   "note": "A night-sky skirt sprinkled with little stars.",
+   "forms": [
+    "anime"
+   ],
+   "slot": "body",
+   "file": "items/wear-starry-skirt.ethie",
+   "img": "items/img/wear-starry-skirt.png"
+  },
+  {
+   "id": "acc-crown",
+   "name": "Tiny Crown",
+   "kind": "accessory",
+   "note": "Royalty, obviously.",
+   "forms": [
+    "classic"
+   ],
+   "slot": "head",
+   "file": "items/acc-crown.ethie",
+   "img": "items/img/acc-crown.png"
+  },
+  {
+   "id": "acc-bow",
+   "name": "Big Bow",
+   "kind": "accessory",
+   "note": "A pink bow, tied slightly crooked on purpose.",
+   "forms": [
+    "classic"
+   ],
+   "slot": "head",
+   "file": "items/acc-bow.ethie",
+   "img": "items/img/acc-bow.png"
+  },
+  {
+   "id": "acc-sunglasses",
+   "name": "Cool Shades",
+   "kind": "accessory",
+   "note": "Too cool for the desktop.",
+   "forms": [
+    "classic"
+   ],
+   "slot": "face",
+   "file": "items/acc-sunglasses.ethie",
+   "img": "items/img/acc-sunglasses.png"
+  },
+  {
+   "id": "acc-party-hat",
+   "name": "Party Hat",
+   "kind": "accessory",
+   "note": "For birthdays, launches and finished homework.",
+   "forms": [
+    "classic"
+   ],
+   "slot": "head",
+   "file": "items/acc-party-hat.ethie",
+   "img": "items/img/acc-party-hat.png"
+  },
+  {
+   "id": "move-victory-dance",
+   "name": "Victory Dance",
+   "kind": "move",
+   "note": "Little hops for every win.",
+   "forms": [
+    "classic",
+    "anime"
+   ],
+   "file": "items/move-victory-dance.ethie",
+   "img": "items/img/move-victory-dance.png",
+   "move": {
+    "ms": 1400,
+    "repeat": 2,
+    "pose": "dance",
+    "steps": [
+     {
+      "at": 0
+     },
+     {
+      "at": 0.2,
+      "y": -10,
+      "rot": -10
+     },
+     {
+      "at": 0.4,
+      "sx": 1.06,
+      "sy": 0.94
+     },
+     {
+      "at": 0.6,
+      "y": -10,
+      "rot": 10
+     },
+     {
+      "at": 0.8,
+      "sx": 1.06,
+      "sy": 0.94
+     },
+     {
+      "at": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-moonwalk",
+   "name": "Moonwalk",
+   "kind": "move",
+   "note": "Glides backwards like it is nothing.",
+   "forms": [
+    "classic",
+    "anime"
+   ],
+   "file": "items/move-moonwalk.ethie",
+   "img": "items/img/move-moonwalk.png",
+   "move": {
+    "ms": 2600,
+    "repeat": 1,
+    "pose": "proud",
+    "steps": [
+     {
+      "at": 0
+     },
+     {
+      "at": 0.2,
+      "x": -8,
+      "y": -2,
+      "rot": -3
+     },
+     {
+      "at": 0.4,
+      "x": -16
+     },
+     {
+      "at": 0.6,
+      "x": -24,
+      "y": -2,
+      "rot": -3
+     },
+     {
+      "at": 0.75,
+      "x": -24,
+      "rot": 4
+     },
+     {
+      "at": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-barrel-roll",
+   "name": "Barrel Roll",
+   "kind": "move",
+   "note": "A full spin in mid-air. Show-off.",
+   "forms": [
+    "classic",
+    "anime"
+   ],
+   "file": "items/move-barrel-roll.ethie",
+   "img": "items/img/move-barrel-roll.png",
+   "move": {
+    "ms": 1300,
+    "repeat": 1,
+    "pose": "eureka",
+    "steps": [
+     {
+      "at": 0
+     },
+     {
+      "at": 0.25,
+      "y": -18,
+      "sx": 0.95,
+      "sy": 1.05
+     },
+     {
+      "at": 0.65,
+      "y": -18,
+      "rot": 360
+     },
+     {
+      "at": 0.85,
+      "y": 2,
+      "rot": 360,
+      "sx": 1.08,
+      "sy": 0.92
+     },
+     {
+      "at": 1,
+      "rot": 360
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-sleepy-float",
+   "name": "Sleepy Float",
+   "kind": "move",
+   "note": "A slow, drowsy drift. Good for late nights.",
+   "forms": [
+    "classic",
+    "anime"
+   ],
+   "file": "items/move-sleepy-float.ethie",
+   "img": "items/img/move-sleepy-float.png",
+   "move": {
+    "ms": 5000,
+    "repeat": 1,
+    "pose": "yawn",
+    "steps": [
+     {
+      "at": 0
+     },
+     {
+      "at": 0.25,
+      "y": -6,
+      "rot": -5
+     },
+     {
+      "at": 0.5,
+      "y": -10
+     },
+     {
+      "at": 0.75,
+      "y": -6,
+      "rot": 5
+     },
+     {
+      "at": 1
+     }
+    ]
+   }
+  }
+ ],
+ "comingLater": [
+  {
+   "name": "Seasonal outfits",
+   "note": "Winter, festival and birthday sets."
+  },
+  {
+   "name": "New skills",
+   "note": "Things she can do for you, always asking first."
+  },
+  {
+   "name": "Thinking modes",
+   "note": "Focus, study and story moods for her mind."
+  }
+ ]
+}

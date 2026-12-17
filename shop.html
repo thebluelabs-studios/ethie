@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wardrobe · Ethie</title>
+<meta name="description" content="Free colour styles, clothes, accessories and moves for Ethie, your desktop companion. Free for life." />
+<meta property="og:title" content="Ethie's wardrobe: free for life" />
+<meta property="og:description" content="Colour styles, clothes, accessories and new moves for Ethie. Download, open, done." />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Ethie home"><span class="brand-mark" data-ethie="nav" data-face="happy"></span><span class="brand-name">ethie</span></a>
+  <nav class="nav-links" aria-label="Main"><a href="index.html">home</a><a href="shop.html" aria-current="page">wardrobe</a><a href="index.html#early">early access</a><a href="index.html#faq">faq</a></nav>
+  <a class="btn btn-small" href="index.html#download">download</a>
+</header>
+
+<main>
+  <section class="section shop-hero">
+    <p class="eyebrow">the wardrobe</p>
+    <h1 class="h2">dress her up. <span class="grad">free for life.</span></h1>
+    <p class="sub">New colours, clothes, little accessories and moves for Ethie. Everything here is free, and anything you get now stays yours for good. No account, no catch.</p>
+    <ol class="steps">
+      <li><b>1</b><span>press <em>get it free</em> on anything you like</span></li>
+      <li><b>2</b><span>open the downloaded file</span></li>
+      <li><b>3</b><span>she puts it on (or shows off the move) right away</span></li>
+    </ol>
+    <p class="fine">Change outfits any time: right-click Ethie, then <em>Wardrobe</em>. Needs Ethie 1.4 or newer (she updates herself). Every item is signed by Blue Labs Studio, so she only accepts real ones.</p>
+  </section>
+
+  <section class="section shop" id="items">
+    <div class="chips shop-filters" role="group" aria-label="Show">
+      <button class="chip on" data-kind="all">everything</button>
+      <button class="chip" data-kind="style">colour styles</button>
+      <button class="chip" data-kind="clothes">clothes</button>
+      <button class="chip" data-kind="accessory">accessories</button>
+      <button class="chip" data-kind="move">moves</button>
+    </div>
+    <div class="shop-grid" id="shop-grid" aria-live="polite"></div>
+    <noscript><p class="sub">The wardrobe needs JavaScript to show the items.</p></noscript>
+  </section>
+
+  <section class="section shop-later">
+    <h2 class="h2"><span class="px">✧</span> coming later</h2>
+    <p class="sub">Some bigger extras are on the way. What's above stays free for life, whatever comes next.</p>
+    <div class="later-grid" id="later-grid"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <nav class="foot-links" aria-label="Legal"><a href="privacy.html">privacy</a><a href="terms.html">terms</a><a href="refunds.html">refunds &amp; cancellation</a><a href="contact.html">contact</a></nav>
+  <div class="foot-line"><span class="ethie tiny" data-ethie="foot" data-face="sleep"></span><span>© 2026 Ethie · made of stardust and stubbornness</span></div>
+</footer>
+
+<script src="ethie.js"></script>
+<script src="site.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>
